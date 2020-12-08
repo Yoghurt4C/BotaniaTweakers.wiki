@@ -1,5 +1,7 @@
 1. Navigate to data/modid/diskettes/ and create a javascript file, like mycooltweaker.js;
-2. This is optional, but for convenience's sake, you can write in something like `var BT = diskette.require("botaniatweaker.BotaniaDriver");` at the top of your file if you don't want to write that require() out on every line. The variable name can be anything, not just `BT`.
+2. This is optional, but for convenience's sake, you can write in something like
+##### `var BT = diskette.require("botaniatweaker.BotaniaDriver");`
+at the top of your file if you don't want to write that require() out on every line. The variable name can be anything, not just `BT`.
 
 Before you go - this mod tries to process Ingredients and ItemStacks using its own syntax before using fallback. Here are some examples:
 ```js
