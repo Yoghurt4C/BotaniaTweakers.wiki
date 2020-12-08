@@ -40,7 +40,7 @@ event.recipes.botania.mana_infusion({
         catalyst: 'minecraft:bricks', // BlockState, specifies the block that must be present under the mana pool for this recipe to work - optional
         group: 'botania:flower_cycle' // String, specifies the recipe group this recipe belongs to. I can't imagine why you'd ever use this - optional
     })
-    // "Compact" argument-based syntax. The first, fifth and sixth arguments are optional. Functionally identical to the above method.
+    // "Compact" argument-based syntax. The first, fifth and sixth arguments are optional - but the sixth requires the 5th to be present. Functionally identical to the above method.
     event.recipes.botania.mana_infusion('infusion_arg_test', 'minecraft:diamond_block', 'minecraft:brick', 1000, 'minecraft:gold_block')
 ```
 #### Petal Apothecary
