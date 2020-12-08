@@ -42,6 +42,8 @@ event.recipes.botania.mana_infusion({
     })
     // "Compact" argument-based syntax. The first, fifth and sixth arguments are optional - but the sixth requires the 5th to be present. Functionally identical to the above method.
     event.recipes.botania.mana_infusion('infusion_arg_test', 'minecraft:diamond_block', 'minecraft:brick', 1000, 'minecraft:gold_block')
+    // valid arg-based entry
+    event.recipes.botania.mana_infusion('minecraft:diamond_block', 'minecraft:brick', 1000, null, 'botania:flower_cycle')
 ```
 #### Petal Apothecary
 ```js
