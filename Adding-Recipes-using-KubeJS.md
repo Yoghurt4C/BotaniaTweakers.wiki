@@ -59,8 +59,13 @@ event.recipes.botania.petal_apothecary({
 ```js
 event.recipes.botania.pure_daisy({
         id: 'daisy_test', // String, specifies the "name" of the recipe - optional
-        output: 'minecraft:coarse_dirt', // BlockState, specifies the output
-        input: 'minecraft:coal_ore', // StateIngredient, specifies the input
+        output: {
+            name: 'minecraft:coarse_dirt' // mandatory JsonObject
+        },
+        input: {
+            type: 'block', //object type, can be "block", "state", "blocks" or "tag"
+            block: 'minecraft:coal_ore' //input state itself - this property name should be the same as the one specified in "type"
+        },
         time: 20 // int, specifies the amount of ticks a blockspace has to receive to convert into the output state - optional
     })
     // "Compact" argument-based syntax. The first and fourth arguments are optional. Functionally identical to the above method.
